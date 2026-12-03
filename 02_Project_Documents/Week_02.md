@@ -1,9 +1,13 @@
 
 # Week 2 — Connectivity and Hybrid Networking
 
+![Week 2 Architecture](../03_Evidence/Week_02/S1/Week2-Architecture.png)
+
 ## Overview
 
 Building on the core infrastructure established in Week 1, this phase focuses on private connectivity, network segmentation, hybrid networking, and network traffic analysis.
+
+The architecture illustrates implemented components, proposed connectivity solutions, account restrictions, and infrastructure preparation for Week 3.
 
 ## VPC Peering
 
@@ -146,11 +150,11 @@ An external table was created in Amazon Athena to query the stored flow logs usi
 
 ![Athena External Table](../03_Evidence/Week_02/S5/AthenaQueryTable.png)
 
-### Traffic Analysis
+## Traffic Analysis
 
 The analysis focused on accepted and rejected traffic, communication between the Hub and Spoke instances, and verification of network segmentation.
 
-#### Accepted and Rejected Traffic
+### Accepted and Rejected Traffic
 
 The analyzed dataset contained:
 
@@ -164,13 +168,13 @@ These results represent the analyzed flow log records for November 21, 2026, rat
 
 ![Accepted and Rejected Traffic](../03_Evidence/Week_02/S5/S5-Athena-Accept-Reject.png)
 
-#### Routing and Segmentation Validation
+### Routing and Segmentation Validation
 
 Athena queries confirmed accepted ICMP traffic between the Hub and Spoke instances and rejected TCP traffic from the Spoke instance to the Hub.
 
 ![Routing and Segmentation Evidence](../03_Evidence/Week_02/S5/S5-Routing-Segmentation-Evidence.png)
 
-#### HTTP Traffic Rejection
+### HTTP Traffic Rejection
 
 Additional analysis confirmed that TCP traffic originating from the Spoke instance (`10.1.1.232`) and targeting the Hub application instance (`10.0.11.228`) on port 80 was rejected.
 
@@ -207,4 +211,5 @@ The resulting infrastructure provides a foundation for the edge networking and s
 ## Evidence
 
 [View All Week 2 Implementation Evidence](../03_Evidence/Week_02)
+
 
