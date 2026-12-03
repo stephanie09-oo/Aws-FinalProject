@@ -1,7 +1,7 @@
 
 # Week 2 — Connectivity and Hybrid Networking
 
-![Week 2 Architecture](../03_Evidence/Week_02/S1/Week2-Architecture.png)
+![Week 2 Architecture](../03_Evidence/Week_02/S1/Week2Architecture.png)
 
 ## Overview
 
