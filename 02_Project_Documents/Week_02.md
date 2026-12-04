@@ -120,23 +120,6 @@ Virtual Private Gateway creation was also blocked by an explicit SCP restriction
 
 ![Virtual Private Gateway Restriction](../03_Evidence/Week_02/S4/S4-VGW-SCP-Denied.png)
 
-## AWS Direct Connect
-
-Direct Connect was covered as a conceptual hybrid connectivity solution.
-
-Unlike Site-to-Site VPN, which uses encrypted tunnels over the internet, Direct Connect provides dedicated network connectivity between an external environment and AWS.
-
-Direct Connect was not deployed as part of the lab implementation.
-
-## Connectivity Services Comparison
-
-| Feature | VPC Peering | Transit Gateway | PrivateLink |
-|---|---|---|---|
-| Connectivity | VPC-to-VPC | Centralized network connectivity | Service-level access |
-| Routing | Direct | Centralized | Endpoint-based |
-| Transitive Routing | Not supported | Supported | Not applicable |
-| Best Use Case | Small network architectures | Multiple VPCs and hybrid networks | Private service exposure |
-| Implementation Status | Verified | Restricted | Restricted |
 
 ## VPC Flow Logs and Amazon Athena
 
